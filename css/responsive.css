@@ -1,0 +1,70 @@
+/* Responsive adjustments */
+@media (max-width: 900px) {
+    .nav-list {
+        position: fixed;
+        inset: 0 0 auto 0;
+        padding: 5rem 1.5rem 2rem;
+        flex-direction: column;
+        gap: 1.2rem;
+        background: rgba(6,26,20,0.96);
+        backdrop-filter: blur(18px);
+        border-right: 1px solid rgba(255,255,255,0.08);
+        transform: translateX(-110%);
+        transition: transform 0.35s ease;
+        z-index: 40;
+    }
+
+    .nav-list.open {
+        transform: translateX(0);
+    }
+
+    .header-inner {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .nav-actions {
+        gap: 0.7rem;
+    }
+
+    .hero {
+        padding-top: 6rem;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .hero-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .brand-copy { display: none; }
+    .hero-actions { flex-direction: column; align-items: stretch; }
+    .btn { width: 100%; }
+    .gallery-grid { grid-template-columns: 1fr; }
+    .nav-actions { width: 100%; justify-content: flex-end; }
+    .header-inner { gap: 0.5rem; }
+    .card-grid, .news-grid { grid-template-columns: 1fr; }
+    .admissions-grid, .contact-grid { gap: 1.5rem; }
+    .hero { min-height: auto; padding-bottom: 4rem; }
+    .section-head { margin-bottom: 2rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+    }
+}

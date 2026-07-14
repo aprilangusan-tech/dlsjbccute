@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="De La Salle John Bosco College landing page with a modern glassmorphism experience.">
+    <title>De La Salle John Bosco College • Bislig City</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SZ+Y1Dlj010Iw+XsJ6ztuVnV0wPtnD2h4wrP5e1/O7ATjP0I5xN7NXXpGYDsz3t3iM3t7yjxY+JeY2Jgk2b3bg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="theme-dark">
+
+<div class="loader-overlay" id="loaderOverlay">
+    <div class="loader-card">
+        <div class="loader-logo">
+            <span>D</span><span class="logo-divider"></span><span>J</span>
+        </div>
+        <p>De La Salle John Bosco College</p>
+        <div class="loader-track">
+            <div class="loader-progress" id="loaderProgress"></div>
+        </div>
+        <small>Preparing your experience...</small>
+    </div>
+</div>
+
+<div class="progress-wrap"><div class="progress-bar" id="scrollProgress"></div></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="brand-block" href="#home">
+            <img class="brand-logo" src="assets/images/dlsjbc_logo.jpg" alt="DLSJBC logo">
+            <div class="brand-copy">
+                <span class="brand-name">DLSJBC</span>
+            </div>
+        </a>
+
+        <div class="nav-actions">
+            <nav class="nav-panel" id="mainNav">
+                <ul class="nav-list">
+                    <li><a class="nav-link active" href="#home">Home</a></li>
+                    <li><a class="nav-link" href="#about">About</a></li>
+                    <li><a class="nav-link" href="#academics">Academics</a></li>
+                    <li><a class="nav-link" href="#admissions">Admissions</a></li>
+                    <li><a class="nav-link" href="#news">News</a></li>
+                    <li><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="hero section-split" id="home">
+        <div class="hero-visual">
+            <div class="hero-orb orb-one"></div>
+            <div class="hero-orb orb-two"></div>
+            <div class="hero-orb orb-three"></div>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container hero-panel">
+            <div class="hero-copy">
+                <span class="eyebrow">Lasallian education, modern growth</span>
+                <h1>DE LA SALLE<br>JOHN BOSCO COLLEGE</h1>
+                <p class="hero-description">A premium educational experience rooted in faith, service, and community leadership.</p>
+                <div class="hero-actions">
+                    <a href="#admissions" class="btn btn-primary">Apply Now</a>
+                    <a href="#gallery" class="btn btn-secondary">Explore Campus</a>
+                </div>
+                <div class="hero-pill-list">
+                    <span class="pill">Premium Academics</span>
+                    <span class="pill">Leadership Programs</span>
+                    <span class="pill">Global Mindset</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="panel about-panel" id="about">
+        <div class="container section-head">
+            <span class="eyebrow">About the College</span>
+            <h2>Serving learners with excellence, faith, and purpose.</h2>
+            <p>De La Salle John Bosco College combines tradition and innovation to build empowered students ready for future leadership and service.</p>
+        </div>
+
+        <div class="container card-grid">
+            <article class="feature-card reveal-left">
+                <div class="feature-icon"><i class="fas fa-landmark"></i></div>
+                <h3>School History</h3>
+                <p>Founded to nurture academic growth and values-based leadership in Bislig City, DLSJBC has become a pillar for the region.</p>
+            </article>
+            <article class="feature-card reveal-up">
+                <div class="feature-icon"><i class="fas fa-bullseye"></i></div>
+                <h3>Mission</h3>
+                <p>To form competent and compassionate learners through transformative education and meaningful community engagement.</p>
+            </article>
+            <article class="feature-card reveal-right">
+                <div class="feature-icon"><i class="fas fa-eye"></i></div>
+                <h3>Vision</h3>
+                <p>To be a leading Lasallian institution recognized for academic excellence, innovation, and service-driven impact.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="panel academics-panel" id="academics">
+        <div class="container section-head">
+            <span class="eyebrow">Programs</span>
+            <h2>Academic paths designed for growth.</h2>
+            <p>Our portfolio includes senior high, college, and career-ready offerings built for modern learners.</p>
+        </div>
+
+        <div class="container card-grid">
+            <article class="program-card reveal-up">
+                <div class="program-icon"><i class="fas fa-flask"></i></div>
+                <h3>Science & Technology</h3>
+                <p>Advanced STEM learning with laboratory experiences and practical research.</p>
+                <a href="#contact" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </article>
+            <article class="program-card reveal-up delay-1">
+                <div class="program-icon"><i class="fas fa-chart-line"></i></div>
+                <h3>Business Studies</h3>
+                <p>Entrepreneurship, finance, and leadership development for future changemakers.</p>
+                <a href="#contact" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </article>
+            <article class="program-card reveal-up delay-2">
+                <div class="program-icon"><i class="fas fa-hard-hat"></i></div>
+                <h3>Technical Education</h3>
+                <p>Industry-ready skill-building in IT, design, and applied technology fields.</p>
+                <a href="#contact" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </article>
+            <article class="program-card reveal-up delay-3">
+                <div class="program-icon"><i class="fas fa-hands-helping"></i></div>
+                <h3>Community Leadership</h3>
+                <p>Programs centered on social responsibility, service projects, and values formation.</p>
+                <a href="#contact" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </article>
+        </div>
+    </section>
+
+    <section class="panel admissions-panel" id="admissions">
+        <div class="container admissions-grid">
+            <div class="glass-card admissions-copy reveal-left">
+                <span class="eyebrow">Admissions</span>
+                <h2>Your pathway to a future of faith and leadership.</h2>
+                <p>Apply today to join a vibrant academic community that balances strong scholarship with meaningful service.</p>
+                <ul class="admissions-list">
+                    <li><i class="fas fa-check-circle"></i> Selective programs aligned with real-world careers.</li>
+                    <li><i class="fas fa-check-circle"></i> Student support, campus mentorship, and Lasallian guidance.</li>
+                    <li><i class="fas fa-check-circle"></i> Scholarship opportunities and financial aid support.</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary">Request Information</a>
+            </div>
+            <div class="glass-card admission-stats reveal-right">
+                <div class="stat-block">
+                    <span class="stat-value" data-target="98">98%</span>
+                    <span class="stat-label">Graduate Success</span>
+                </div>
+                <div class="stat-block">
+                    <span class="stat-value" data-target="120">120</span>
+                    <span class="stat-label">Community Projects</span>
+                </div>
+                <div class="stat-block">
+                    <span class="stat-value" data-target="14">14</span>
+                    <span class="stat-label">Faculty Awards</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="panel news-panel" id="news">
+        <div class="container section-head">
+            <span class="eyebrow">News</span>
+            <h2>Stay current with campus announcements.</h2>
+            <p>Fresh stories, events, and updates from the heart of DLSJBC.</p>
+        </div>
+
+        <div class="container news-grid">
+            <article class="news-card reveal-up">
+                <div class="card-image">
+                    <img src="assets/images/news-1.svg" alt="Enrollment announcement" loading="lazy">
+                </div>
+                <div class="card-copy">
+                    <span class="news-date">May 12, 2026</span>
+                    <h3>Enrollment Now Open</h3>
+                    <p>Secure your place with early application advantages and discover our modern learning pathways.</p>
+                    <a href="#contact" class="card-link">Read More</a>
+                </div>
+            </article>
+            <article class="news-card reveal-up delay-1">
+                <div class="card-image">
+                    <img src="assets/images/news-2.svg" alt="Campus event announcement" loading="lazy">
+                </div>
+                <div class="card-copy">
+                    <span class="news-date">April 28, 2026</span>
+                    <h3>Community Leadership Summit</h3>
+                    <p>Students and faculty gathered to shape plans for service, sustainability, and shared growth.</p>
+                    <a href="#contact" class="card-link">Read More</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="panel gallery-panel" id="gallery">
+        <div class="container section-head">
+            <span class="eyebrow">Gallery</span>
+            <h2>See the campus in motion.</h2>
+            <p>A curated view of learning spaces, student life, and modern facilities.</p>
+        </div>
+
+        <div class="container gallery-grid">
+            <div class="gallery-card reveal-left">
+                <img src="assets/images/gallery-1.svg" alt="Campus architecture" loading="lazy">
+                <div class="gallery-overlay"><span>Campus Life</span></div>
+            </div>
+            <div class="gallery-card reveal-up delay-1">
+                <img src="assets/images/gallery-2.svg" alt="Students collaborating" loading="lazy">
+                <div class="gallery-overlay"><span>Learning Spaces</span></div>
+            </div>
+            <div class="gallery-card reveal-up delay-2">
+                <img src="assets/images/gallery-3.svg" alt="Theater event" loading="lazy">
+                <div class="gallery-overlay"><span>Student Events</span></div>
+            </div>
+            <div class="gallery-card reveal-right delay-3">
+                <img src="assets/images/gallery-4.svg" alt="Modern campus" loading="lazy">
+                <div class="gallery-overlay"><span>Modern Facilities</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="panel contact-panel" id="contact">
+        <div class="container section-head">
+            <span class="eyebrow">Contact</span>
+            <h2>Get in touch with DLSJBC.</h2>
+            <p>Ask about admissions, programs, and campus visits. We're here to help.</p>
+        </div>
+
+        <div class="container contact-grid">
+            <div class="glass-card contact-info reveal-left">
+                <div class="contact-block">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>info@dlsjbc.edu.ph</p>
+                    </div>
+                </div>
+                <div class="contact-block">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+63 917 123 4567</p>
+                    </div>
+                </div>
+                <div class="contact-block">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Bislig City, Surigao del Sur</p>
+                    </div>
+                </div>
+                <div class="map-placeholder">
+                    <span>Google Map Placeholder</span>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <form class="glass-card contact-form reveal-right" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+                <p class="form-note">We respect your privacy and will respond within 24 hours.</p>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <div class="brand-mark small">D</div>
+            <div>
+                <h3>De La Salle John Bosco College</h3>
+                <p>Bislig City • Surigao del Sur</p>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <a href="#about">About</a>
+            <a href="#academics">Academics</a>
+            <a href="#admissions">Admissions</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-copy">
+            <p>© 2026 DLSJBC. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+<div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close preview"><i class="fas fa-times"></i></button>
+        <img src="" alt="Preview" id="lightboxImage">
+    </div>
+</div>
+
+<script src="js/loader.js" defer></script>
+<script src="js/darkmode.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/script.js" defer></script>
+</body>
+</html>

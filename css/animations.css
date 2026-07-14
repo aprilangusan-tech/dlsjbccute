@@ -1,0 +1,107 @@
+/* Animation utilities and keyframes */
+@keyframes float {
+    from { transform: translateY(0px) translateX(0px); }
+    to { transform: translateY(-24px) translateX(18px); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulseGlow {
+    from { box-shadow: 0 0 0 0 rgba(29,185,84,0.35); }
+    to { box-shadow: 0 0 0 22px rgba(29,185,84,0); }
+}
+
+@keyframes hero-zoom {
+    from { transform: scale(1.01); }
+    to { transform: scale(1.07); }
+}
+
+@keyframes particles-float {
+    from { transform: translateY(0px) translateX(0px); }
+    to { transform: translateY(-18px) translateX(12px); }
+}
+
+@keyframes loaderGrow {
+    0% { width: 0%; }
+    100% { width: 100%; }
+}
+
+.reveal-up,
+.reveal-left,
+.reveal-right {
+    opacity: 0;
+    transform: translateY(32px);
+    animation: fadeInUp 0.92s ease forwards;
+    animation-delay: 0.2s;
+}
+
+.reveal-left { transform: translateX(-32px); }
+.reveal-right { transform: translateX(32px); }
+
+.reveal-up.delay-1 { animation-delay: 0.3s; }
+.reveal-up.delay-2 { animation-delay: 0.4s; }
+.reveal-up.delay-3 { animation-delay: 0.5s; }
+
+.loader-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 99;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(180deg, rgba(6,26,20,0.95), rgba(6,26,20,0.98));
+    transition: opacity 0.7s ease;
+}
+
+.loader-card {
+    width: min(420px, calc(100% - 3rem));
+    padding: 2.5rem;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 28px;
+    backdrop-filter: blur(22px);
+    text-align: center;
+    box-shadow: 0 40px 90px rgba(0,0,0,0.3);
+    animation: fadeInUp 0.85s ease forwards;
+}
+
+.loader-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    margin-bottom: 1rem;
+    color: white;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.logo-divider {
+    width: 2px;
+    height: 32px;
+    background: linear-gradient(180deg, #1DB954, #34D399);
+    border-radius: 999px;
+}
+
+.loader-track {
+    width: 100%;
+    height: 12px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.08);
+    overflow: hidden;
+    margin: 1.8rem 0 1rem;
+}
+
+.loader-progress {
+    width: 0;
+    height: 100%;
+    background: linear-gradient(90deg, #1DB954, #20C997);
+    border-radius: inherit;
+}
+
+.loader-card p,
+.loader-card small {
+    color: var(--text);
+}
